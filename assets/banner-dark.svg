@@ -1,0 +1,59 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ox-bg-d" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111210"/>
+      <stop offset="55%" stop-color="#151613"/>
+      <stop offset="100%" stop-color="#191a17"/>
+    </linearGradient>
+    <radialGradient id="ox-glow-1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff843d" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#c24e0e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ff843d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ox-glow-2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c24e0e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#c24e0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ox-accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff843d" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff843d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ff843d" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="ox-grid-d" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#f0eee7" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base -->
+  <rect x="0.75" y="0.75" width="1278.5" height="318.5" rx="20" fill="url(#ox-bg-d)" stroke="#2c2f27" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1278" height="318" rx="20" fill="url(#ox-grid-d)"/>
+
+  <!-- Ambient OpportunityX Orange Glow -->
+  <circle cx="1090" cy="60" r="260" fill="url(#ox-glow-1)"/>
+  <circle cx="160" cy="285" r="210" fill="url(#ox-glow-2)"/>
+
+  <!-- Top eyebrow pill -->
+  <g transform="translate(76, 56)">
+    <rect width="268" height="30" rx="15" fill="#20211d" stroke="#ff843d" stroke-opacity="0.35" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#ff843d"/>
+    <text x="32" y="19.5" fill="#f5ae7e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">OPPORTUNITYX · FOUNDER</text>
+  </g>
+
+  <!-- Top right MSME badge -->
+  <text x="1204" y="75" text-anchor="end" fill="#a5ad99" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" letter-spacing="1">INDIA · MSME REGISTERED</text>
+
+  <!-- Main Name -->
+  <text x="76" y="160" fill="#f0eee7" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">Anurag Verma<tspan fill="#ff843d">.</tspan></text>
+
+  <!-- Role Subtitle -->
+  <text x="76" y="206" fill="#b9bdae" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="22" font-weight="500" letter-spacing="-0.2">
+    Full Stack Developer  <tspan fill="#ff843d">·</tspan>  AI Builder  <tspan fill="#ff843d">·</tspan>  BCA Student
+  </text>
+
+  <!-- Bottom rule -->
+  <line x1="76" y1="240" x2="1204" y2="240" stroke="url(#ox-accent-line)" stroke-width="1.2"/>
+
+  <!-- Bottom tagline -->
+  <text x="76" y="274" fill="#f5ae7e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" letter-spacing="0.6">Building the Unified Student OS for India — solo, end-to-end.</text>
+  <text x="1204" y="274" text-anchor="end" fill="#a5ad99" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.2">BUILD. BREAK. LEARN. REBUILD.</text>
+</svg>

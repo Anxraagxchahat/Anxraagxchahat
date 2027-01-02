@@ -1,77 +1,110 @@
-# Anurag Verma
+<div align="center">
 
-Founder of OpportunityX | Building the Unified Student OS for India
+<!-- Theme-aware OpportunityX Brand Hero Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Anurag Verma — Founder of OpportunityX" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-Building products at the intersection of software, AI and real-world problems.
+<br/><br/>
 
-## About
+[![OpportunityX](https://img.shields.io/badge/OpportunityX-Ecosystem-ff843d?style=for-the-badge&labelColor=111210)](https://opportunityx.co.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-c24e0e?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111210)](https://linkedin.com/in/anuragverma-opportunityx)
+[![X](https://img.shields.io/badge/X-@Anxrag__verma-f0eee7?style=for-the-badge&logo=x&logoColor=white&labelColor=111210)](https://x.com/Anxrag_verma)
+[![MSME](https://img.shields.io/badge/MSME-UDYAM--UP--62--0062383-22c55e?style=for-the-badge&labelColor=111210)](https://opportunityx.co.in)
 
-I am Anurag Verma, Founder of OpportunityX.
+</div>
 
-Indian college students waste hours jumping across chaotic Telegram groups, shady internship mills, and stressful 75% attendance rules.
+<br/>
 
-I am building OpportunityX solo - to replace that chaos with clean, deterministic software.
+## `01` — About
 
-I architect and ship everything end-to-end, alone - React, TypeScript, FastAPI, AI and WhatsApp Cloud API.
+Indian college students lose hours jumping across chaotic Telegram groups, sketchy internship mills, and stressful `75%` attendance rules.
 
-My interests: Full Stack Development, AI / ML, Automation, Product Engineering
+I'm **Anurag Verma** — a **BCA student & solo founder** building **OpportunityX** to replace that chaos with calm, deterministic software. I architect, design, ship, and scale everything end-to-end: **React · TypeScript · Capacitor Android · FastAPI · Supabase · AI · WhatsApp Cloud API**.
 
-Build something useful. Make it better. Ship it.
+> *Idea → Architecture → Code → Test → Deploy → Improve.*
 
-## What I am Building
+---
 
-OpportunityX - Official Ecosystem
-My main hub. What I do, what I am building, editorials, articles and updates - everything lives here.
-https://opportunityx.co.in
+## `02` — The OpportunityX Ecosystem
 
-OpportunityX Radar - My First Website
-Unified discovery engine for verified hackathons, internships, and grants. Zero spam, zero forwarded rumors.
-https://radar.opportunityx.co.in
+Six connected portals sharing one unified **OpportunityX identity**, design system, and mission.
 
-Skeddo - My First Mobile App
-Academic and attendance recovery OS with WhatsApp automation and zero-hallucination attendance math.
-https://skeddo.opportunityx.co.in
+| Portal | Role | Live |
+| :--- | :--- | :---: |
+| **OpportunityX** | **Official Ecosystem HQ** — What I build, editorials, articles & product updates | [`opportunityx.co.in`](https://opportunityx.co.in) |
+| **OpportunityX Hub** | **Unified Identity Vault** — Single Sign-On, `OX ID`, Passkeys & 2FA across every app | [`my.opportunityx.co.in`](https://my.opportunityx.co.in) |
+| **OpportunityX Radar** | **First Website** — Verified hackathons, internships & grants (zero spam, zero rumors) | [`radar.opportunityx.co.in`](https://radar.opportunityx.co.in) |
+| **Skeddo** | **First Mobile App** — Attendance OS, Smart Skip, Focus Mode, 1v1 Study Rooms & WhatsApp reports | [`skeddo.opportunityx.co.in`](https://skeddo.opportunityx.co.in) |
+| **AI Resume Analyzer** | **Career Engine** — ATS-tailored resume scoring built for early-career student developers | [`resume.opportunityx.co.in`](https://resume.opportunityx.co.in) |
+| **OpportunityX Verify** | **Trust Layer** — Anti-counterfeit credential verification for campus communities | [`verify.opportunityx.co.in`](https://verify.opportunityx.co.in) |
 
-AI Resume Analyzer
-ATS-tailored resume scoring engine for early-career student developers.
-https://resume.opportunityx.co.in
+---
 
-OpportunityX Verify
-Anti-counterfeit credential verification engine for campus communities.
-https://verify.opportunityx.co.in
+## `03` — Currently Focusing On
 
-## Tech
+```yaml
+status:        "Shipping daily"
+active_focus:  "Skeddo — Attendance OS (Android + Web + WhatsApp)"
+identity:      "OpportunityX Hub — Unified SSO, OX ID, Native Passkeys & MFA"
+learning:      "AI / ML & Production Automation"
+education:     "Bachelor of Computer Applications (BCA)"
+philosophy:    "Not everything I build becomes a product. Everything teaches me something."
+```
 
-Python, JavaScript, TypeScript, HTML, CSS, React, Vite, Next.js, Tailwind, Node.js, FastAPI, Firebase, Postgres, MongoDB, Git, GitHub, VS Code, Figma
+---
 
-## Currently
+## `04` — Tech Stack
 
-Building - OpportunityX - Unified Student OS
-Learning - AI / Machine Learning
-Exploring - Full Stack Architecture
-Experimenting - Automation and APIs
-Improving - Product Design and UX
+**Languages & Frontend**  
+![TypeScript](https://img.shields.io/badge/TypeScript-ff843d?style=flat-square&logo=typescript&logoColor=white&labelColor=191a17)
+![JavaScript](https://img.shields.io/badge/JavaScript-f6a72b?style=flat-square&logo=javascript&logoColor=white&labelColor=191a17)
+![Python](https://img.shields.io/badge/Python-ff843d?style=flat-square&logo=python&logoColor=white&labelColor=191a17)
+![React](https://img.shields.io/badge/React_19-f0eee7?style=flat-square&logo=react&logoColor=ff843d&labelColor=191a17)
+![Next.js](https://img.shields.io/badge/Next.js-f0eee7?style=flat-square&logo=nextdotjs&logoColor=white&labelColor=191a17)
+![Vite](https://img.shields.io/badge/Vite-ff843d?style=flat-square&logo=vite&logoColor=white&labelColor=191a17)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-c24e0e?style=flat-square&logo=tailwindcss&logoColor=white&labelColor=191a17)
 
-## Beyond Code
+**Backend, Mobile & Infrastructure**  
+![FastAPI](https://img.shields.io/badge/FastAPI-ff843d?style=flat-square&logo=fastapi&logoColor=white&labelColor=191a17)
+![Node.js](https://img.shields.io/badge/Node.js-f0eee7?style=flat-square&logo=nodedotjs&logoColor=4ade80&labelColor=191a17)
+![Capacitor](https://img.shields.io/badge/Capacitor_8-ff843d?style=flat-square&logo=capacitor&logoColor=white&labelColor=191a17)
+![Android](https://img.shields.io/badge/Android-4ade80?style=flat-square&logo=android&logoColor=white&labelColor=191a17)
+![Supabase](https://img.shields.io/badge/Supabase-c24e0e?style=flat-square&logo=supabase&logoColor=white&labelColor=191a17)
+![Firebase](https://img.shields.io/badge/Firebase-f6a72b?style=flat-square&logo=firebase&logoColor=white&labelColor=191a17)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-f0eee7?style=flat-square&logo=postgresql&logoColor=7dd3fc&labelColor=191a17)
+![Redis](https://img.shields.io/badge/Redis-ff843d?style=flat-square&logo=redis&logoColor=white&labelColor=191a17)
+![Figma](https://img.shields.io/badge/Figma-c24e0e?style=flat-square&logo=figma&logoColor=white&labelColor=191a17)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-f0eee7?style=flat-square&logo=githubactions&logoColor=ff843d&labelColor=191a17)
 
-I enjoy turning rough ideas into working products.
+---
 
-Idea - Architecture - Code - Test - Deploy - Improve
+## `05` — Contribution Grid · OpportunityX Edition
 
-Not everything I build becomes a product.
-But everything I build teaches me something.
+<div align="center">
 
-## Connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anxraagxchahat/Anxraagxchahat/output/ox-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Anxraagxchahat/Anxraagxchahat/output/ox-snake-light.svg" />
+  <img alt="OpportunityX Orange Contribution Graph" src="https://raw.githubusercontent.com/Anxraagxchahat/Anxraagxchahat/output/ox-snake-dark.svg" width="100%" />
+</picture>
 
-GitHub: https://github.com/Anxraagxchahat
-LinkedIn: https://linkedin.com/in/anuragverma-opportunityx
-X: https://x.com/Anxrag_verma
-Website: https://opportunityx.co.in
+<br/>
 
-Govt. of India Registered MSME Enterprise (UDYAM-UP-62-0062383)
+<img alt="Anurag Verma GitHub Metrics" src="./github-metrics.svg" width="100%" />
 
-Founder and Builder
+</div>
 
-BUILD. BREAK. LEARN. REBUILD.
+---
 
-Still experimenting. Still shipping.
+<div align="center">
+
+**Govt. of India Registered MSME Enterprise** · `UDYAM-UP-62-0062383`
+
+*Still experimenting. Still shipping.*
+
+### **`BUILD.` `BREAK.` `LEARN.` `REBUILD.`**
+
+</div>
